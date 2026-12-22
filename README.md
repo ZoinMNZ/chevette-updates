@@ -21,6 +21,8 @@ Clique no número da versão para ver as mudanças e as instruções específica
 
 ## Instalar e atualizar
 
+Os pacotes históricos até a 1.0.7 mantêm os arquivos originais e o endereço de atualização gravado na época. Use os links desta página para baixar as versões pelo novo canal.
+
 1. Baixe **chevette-win64.zip** na linha da versão desejada. Para verificar o arquivo no PowerShell, execute `Get-FileHash .\chevette-win64.zip -Algorithm SHA256` na pasta do download e compare o resultado com o SHA-256 da publicação.
 2. Antes de atualizar, feche o jogo e faça uma cópia dos saves e das configurações. Confira o caminho de dados em **Configurações → Launcher → Pastas**. Se o caminho for externo à instalação, inclua essa pasta no backup.
 3. Para manter as instalações separadas, extraia cada versão em uma pasta própria, como `chevette-amd-1.0.7`. Copie a pasta de saves para o novo diretório de dados e confirme seu progresso antes de descartar qualquer backup.
