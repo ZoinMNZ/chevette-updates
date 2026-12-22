@@ -2,7 +2,7 @@
 
 Pacotes de teste para Windows 11 x64, com foco em placas Radeon de 8 GB ou mais. Cada versão reúne o launcher, o núcleo e os shaders de substituição da mesma compilação. Você precisa ter sua própria cópia do jogo.
 
-**[Baixar a versão 1.0.5 para Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.5/chevette-win64.zip)** · [Notas da 1.0.5](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.0.5) · [Código da 1.0.5](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.5/chevette-source-v1.0.5.zip)
+**[Baixar a versão 1.0.6 para Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.6/chevette-win64.zip)** · [Notas da 1.0.6](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.0.6) · [Código da 1.0.6](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.6/chevette-source-v1.0.6.zip)
 
 ## Histórico de versões
 
@@ -10,6 +10,7 @@ Clique no número da versão para ver as mudanças e as instruções específica
 
 | Versão | O que mudou | Downloads |
 |:--|:--|:--|
+| [1.0.6](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.0.6) | Proteção de VRAM em placas de 8 GB, troca de upscaling pelo F10 e painel F9 compacto no topo da tela. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.6/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.6/chevette-source-v1.0.6.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.6/SHA256SUMS.txt) |
 | [1.0.5](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.0.5) | Texturas adaptativas nas Radeon de 16 GB compatíveis, F9 e F10 em português e nova rota de 1,30 km. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.5/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.5/chevette-source-v1.0.5.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.5/SHA256SUMS.txt) |
 | [1.0.4](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.0.4) | Benchmark automático de dia e à noite, medições de CPU e VRAM e ajustes na preparação de comandos. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.4/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.4/chevette-source-v1.0.4.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.4/SHA256SUMS.txt) |
 | [1.0.3](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.0.3) | Menos trabalho repetido no envio de comandos e diagnóstico de quadros lentos. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.3/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.3/chevette-source-v1.0.3.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.3/SHA256SUMS.txt) |
@@ -21,9 +22,9 @@ Clique no número da versão para ver as mudanças e as instruções específica
 
 1. Baixe **chevette-win64.zip** na linha da versão desejada. Para verificar o arquivo no PowerShell, execute `Get-FileHash .\chevette-win64.zip -Algorithm SHA256` na pasta do download e compare o resultado com o SHA-256 da publicação.
 2. Antes de atualizar, feche o jogo e faça uma cópia dos saves e das configurações. Confira o caminho de dados em **Configurações → Launcher → Pastas**. Se o caminho for externo à instalação, inclua essa pasta no backup.
-3. Para manter as instalações separadas, extraia cada versão em uma pasta própria, como `chevette-amd-1.0.5`. Copie a pasta de saves para o novo diretório de dados e confirme seu progresso antes de descartar qualquer backup.
+3. Para manter as instalações separadas, extraia cada versão em uma pasta própria, como `chevette-amd-1.0.6`. Copie a pasta de saves para o novo diretório de dados e confirme seu progresso antes de descartar qualquer backup.
 
-Os executáveis de teste das versões 1.0.4 e 1.0.5 estão sem assinatura digital. O Controle Inteligente de Aplicativos pode bloquear a execução. Mantenha as proteções do Windows ativas e guarde a instalação anterior.
+Os executáveis de teste das versões 1.0.4 a 1.0.6 estão sem assinatura digital. O Controle Inteligente de Aplicativos pode bloquear a execução. Mantenha as proteções do Windows ativas e guarde a instalação anterior.
 
 | Situação | Procedimento |
 |:--|:--|
