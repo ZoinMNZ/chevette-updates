@@ -2,7 +2,9 @@
 
 Pacotes de teste para Windows 11 x64, com foco em placas Radeon de 8 GB ou mais. Cada versão reúne o launcher, o núcleo e os shaders de substituição da mesma compilação. Você precisa ter sua própria cópia do jogo.
 
-**[Baixar a versão 1.1.0 para Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.1.0/chevette-win64.zip)** · [Notas da 1.1.0](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.1.0) · [Código da 1.1.0](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.1.0/chevette-source-v1.1.0.zip)
+**[Baixar a versão 1.1.1 para Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.1.1/chevette-win64.zip)** · [Notas da 1.1.1](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.1.1) · [Código da 1.1.1](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.1.1/chevette-source-v1.1.1.zip)
+
+**Para atualizar pelo launcher da 1.1.0**, feche o jogo, faça uma cópia dos saves e clique na versão no rodapé. Confirme **Atualizar e reiniciar**. A partir da 1.1.1, o launcher também cria backups automáticos após as partidas e oferece **Instalar XeSS** em **Configurações → Gráficos** quando o pacote estiver ausente.
 
 ## Histórico de versões
 
@@ -10,6 +12,7 @@ Clique no número da versão para ver as mudanças e as instruções específica
 
 | Versão | O que mudou | Downloads |
 |:--|:--|:--|
+| [1.1.1](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.1.1) | Instalação do XeSS em Gráficos, histórico de partidas, backups automáticos de saves e ajustes de CPU e VRAM. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.1.1/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.1.1/chevette-source-v1.1.1.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.1.1/SHA256SUMS.txt) |
 | [1.1.0](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.1.0) | Menos trabalho repetido na CPU, reaproveitamento de VRAM, diagnósticos de quadros lentos, câmera contínua opcional e controle do Kerosene. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.1.0/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.1.0/chevette-source-v1.1.0.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.1.0/SHA256SUMS.txt) |
 | [1.0.9](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.0.9) | Testes de CPU e VRAM em Avançado, novos diagnósticos da câmera e dos quadros lentos, envio de texturas e reutilização de memória. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.9/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.9/chevette-source-v1.0.9.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.9/SHA256SUMS.txt) |
 | [1.0.8](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.0.8) | Atualizações no launcher, CPU no F9, ViceHook e Kerosene em Mods, diagnóstico de câmera e filas, testes de memória e ZIP com pasta própria. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.8/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.8/chevette-source-v1.0.8.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.0.8/SHA256SUMS.txt) |
@@ -28,14 +31,14 @@ Os pacotes históricos até a 1.0.7 mantêm os arquivos originais e o endereço 
 
 1. Baixe **chevette-win64.zip** na linha da versão desejada. Para verificar o arquivo no PowerShell, execute `Get-FileHash .\chevette-win64.zip -Algorithm SHA256` na pasta do download e compare o resultado com o SHA-256 da publicação.
 2. Antes de atualizar, feche o jogo e faça uma cópia dos saves e das configurações. Confira o caminho de dados em **Configurações → Launcher → Pastas**. Se o caminho for externo à instalação, inclua essa pasta no backup.
-3. Na 1.1.0, abra o ZIP e arraste a pasta completa `chevette-amd-1.1.0` para a Área de Trabalho. Ao usar uma pasta separada, copie os saves e o cache compatível ou confirme os diretórios externos. Mantenha a instalação anterior até verificar o progresso.
+3. Na 1.1.1, abra o ZIP e arraste a pasta completa `chevette-amd-1.1.1` para a Área de Trabalho. Ao usar uma pasta separada, copie os saves e o cache compatível ou confirme os diretórios externos. Mantenha a instalação anterior até verificar o progresso.
 
-Os executáveis de teste das versões 1.0.4 a 1.1.0 estão sem assinatura digital. O Controle Inteligente de Aplicativos pode bloquear a execução. Mantenha as proteções do Windows ativas e guarde a instalação anterior.
+Os executáveis de teste das versões 1.0.4 a 1.1.1 estão sem assinatura digital. O Controle Inteligente de Aplicativos pode bloquear a execução. Mantenha as proteções do Windows ativas e guarde a instalação anterior.
 
 | Situação | Procedimento |
 |:--|:--|
 | Primeira instalação | Extraia o pacote inteiro em uma pasta própria, abra `chevette-launcher.exe` e escolha os diretórios do jogo e dos dados. |
-| Versões até a 1.0.7 | Instale a 1.1.0 manualmente. Os launchers antigos esperam os arquivos soltos na raiz do ZIP. Confira os caminhos do núcleo, dos saves e do cache na nova pasta. |
+| Versões até a 1.0.7 | Instale a 1.1.1 manualmente. Os launchers antigos esperam os arquivos soltos na raiz do ZIP. Confira os caminhos do núcleo, dos saves e do cache na nova pasta. |
 | A partir da 1.0.8 | No Windows, o launcher consulta este canal público ao abrir e avisa no rodapé quando há uma versão mais nova, inclusive de teste. Com o jogo fechado e o núcleo na mesma pasta, clique na versão e confirme **Atualizar e reiniciar**. O launcher baixa e verifica o pacote sem login e mantém saves, configurações, mods e cache na instalação atual. A pasta mantém o nome anterior. Também é possível usar **Configurações → Launcher → Versão do Chevette AMD → Instalar ZIP**. |
 
 O marcador para o modo portátil é `chevette-portable.txt` desde a 1.0.1. A 1.0.0 usa `vodka-portable.txt`. Mantenha o marcador que acompanha o pacote. Evite misturar executáveis e pastas de shaders de versões diferentes. Uma atualização pode refazer o índice de shaders na primeira inicialização. Na 1.0.7, a atualização do tradutor e dos shaders de substituição pode exigir nova preparação.
@@ -58,4 +61,4 @@ A etapa de empacotamento em `.github/workflows/chevette-windows.yml` registra a 
 
 ## Créditos e licença
 
-Chevette AMD é um projeto independente derivado de [VODKA 0.8.1](https://github.com/skuza-oss/vodka/tree/da4549a766325faecbd58d7c0b830b1614d2b44b), de skuza e colaboradores. A 1.0.7 também integra mudanças selecionadas do [VODKA 0.9.0](https://github.com/skuza-oss/vodka/releases/tag/v0.9.0). A 1.0.8 inclui contribuições adaptadas do [VIctory Bogdy](https://radicle.network/nodes/oak.radicle.garden/rad%3AzAcnoYcDAjaT2pVwiEwrtdHZ2DRk). O projeto é distribuído sob [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html). Os pacotes incluem a licença, os créditos e os avisos aplicáveis aos componentes de terceiros.
+Chevette AMD é um projeto independente derivado de [VODKA 0.8.1](https://github.com/skuza-oss/vodka/tree/da4549a766325faecbd58d7c0b830b1614d2b44b), de skuza e colaboradores. A 1.0.7 também integra mudanças selecionadas do [VODKA 0.9.0](https://github.com/skuza-oss/vodka/releases/tag/v0.9.0). A 1.0.8 inclui contribuições adaptadas do [VIctory Bogdy](https://radicle.network/nodes/oak.radicle.garden/rad%3AzAcnoYcDAjaT2pVwiEwrtdHZ2DRk). A 1.1.1 traz adaptações inspiradas em Coroq, Larp More Better e StivenLVDK. Os créditos detalhados acompanham o código-fonte. O projeto é distribuído sob [GPL-3.0-or-later](https://www.gnu.org/licenses/gpl-3.0.html). Os pacotes incluem a licença, os créditos e os avisos aplicáveis aos componentes de terceiros.
