@@ -1,16 +1,16 @@
 # Chevette AMD
 
-Pacotes de teste para Windows 11 x64 com foco em placas Radeon de 8 GB ou mais. A 1.2.3 reúne as edições padrão e Nativo na mesma pasta. Você precisa ter sua própria cópia do jogo.
+Pacotes de teste para Windows 11 x64 com foco em placas Radeon de 8 GB ou mais. A 1.2.4 reúne as edições padrão e Nativo na mesma pasta. Você precisa ter sua própria cópia do jogo.
 
-**[Baixar a versão 1.2.3 para Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.3/chevette-win64.zip)** · [Notas da 1.2.3](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.2.3) · [Código da 1.2.3](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.3/chevette-source-v1.2.3.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.3/SHA256SUMS.txt)
+**[Baixar a versão 1.2.4 para Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.4/chevette-win64.zip)** · [Notas da 1.2.4](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.2.4) · [Código da 1.2.4](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.4/chevette-source-v1.2.4.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.4/SHA256SUMS.txt)
 
-**Para atualizar pelo launcher da 1.2.2**, feche o jogo e o outro launcher. Faça uma cópia dos saves e das configurações. Clique na versão no rodapé, confira **1.2.3** e selecione **Atualizar e reiniciar**.
+**Para atualizar pelo launcher da 1.2.3**, feche o jogo e o outro launcher. Faça uma cópia dos saves e das configurações. Clique na versão no rodapé, confira **1.2.4** e selecione **Atualizar e reiniciar**.
 
-**Se tiver apenas a edição padrão**, verifique novamente as atualizações após instalar a 1.2.3 e escolha **Instalar Nativo → Atualizar e reiniciar** quando disponível. Essa etapa pode baixar o ZIP outra vez. Mantenha os nomes originais e o manifesto `SHA256SUMS.txt`. O ZIP para instalação manual já traz as duas edições.
+**Se tiver apenas a edição padrão**, verifique novamente as atualizações após instalar a 1.2.4 e escolha **Instalar Nativo → Atualizar e reiniciar** quando disponível. Essa etapa pode baixar o ZIP outra vez. Mantenha os nomes originais e o manifesto `SHA256SUMS.txt`. O ZIP para instalação manual já traz as duas edições.
 
-Abra `chevette-launcher.exe` para a edição padrão ou `chevette-native-launcher.exe` para a edição **NATIVO**. Feche uma antes de abrir a outra. As duas compartilham saves e perfis, com caches separados. Os 183 arquivos compartilhados de shaders são idênticos aos da 1.2.2. A primeira abertura pode preparar novos pipelines.
+Abra `chevette-launcher.exe` para a edição padrão ou `chevette-native-launcher.exe` para a edição **NATIVO**. Feche uma antes de abrir a outra. As duas compartilham saves e perfis, com caches separados. Os 183 arquivos compartilhados de shaders são idênticos aos da 1.2.3. A primeira abertura pode preparar novos pipelines.
 
-A 1.2.3 otimiza a gravação de comandos D3D12 e a preparação de texturas no Nativo em Radeon. O histórico de esperas ajuda a preparar pipelines nas próximas aberturas. As duas edições reforçam as verificações de recursos e detalham o diagnóstico da iluminação. Os ganhos de desempenho e a qualidade em movimento ainda precisam de validação em jogo. O benchmark automático continua na edição padrão. GeForce RTX permanece experimental.
+A 1.2.4 prioriza a fluidez em cenas densas. O Nativo em Radeon antecipa listas gráficas e cópias de texturas, reaproveita validações de desenho e coordena as alocações de VRAM. Ainda faltam medições em jogo e comparação visual em movimento. GeForce RTX permanece experimental.
 
 ## Histórico de versões
 
@@ -18,6 +18,7 @@ Clique no número da versão para ver as mudanças e as instruções específica
 
 | Versão | O que mudou | Downloads |
 |:--|:--|:--|
+| [1.2.4](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.2.4) | O Nativo em Radeon antecipa listas gráficas e cópias de texturas, reaproveita validações de desenho e coordena as alocações de VRAM. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.4/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.4/chevette-source-v1.2.4.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.4/SHA256SUMS.txt) |
 | [1.2.3](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.2.3) | Gravação direta de comandos, preparação de texturas e prioridade de pipelines no Nativo em Radeon. Verificações de recursos e diagnóstico de iluminação nas duas edições. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.3/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.3/chevette-source-v1.2.3.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.3/SHA256SUMS.txt) |
 | [1.2.2](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.2.2) | Mais comandos nativos em D3D12, reaproveitamento de memória e cálculos de ray tracing, envios de texturas agrupados e F9 simplificado. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.2/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.2/chevette-source-v1.2.2.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.2/SHA256SUMS.txt) |
 | [1.2.1](https://github.com/ZoinMNZ/chevette-updates/releases/tag/v1.2.1) | Edições padrão e Nativo em launchers separados, mais desenhos em D3D12, menos espaço temporário para geometria, correções de sombras e diagnóstico de cobertura no F9. | [Windows](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.1/chevette-win64.zip) · [Código](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.1/chevette-source-v1.2.1.zip) · [SHA-256](https://github.com/ZoinMNZ/chevette-updates/releases/download/v1.2.1/SHA256SUMS.txt) |
